@@ -5,14 +5,15 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "merge-vscode-cspell-words"
 version = "0.1.0"
-authors = [
-  { name = "Brett Tolbert", email = "bretttolbert@gmail.com" },
-]
+authors = [{ name = "Brett Tolbert", email = "bretttolbert@gmail.com" }]
 description = "Merge cSpell words from VS Code settings files"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "GPL-3.0-only"
 classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
@@ -20,16 +21,19 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Text Processing :: General",
+    "Topic :: Utilities",
 ]
 
-  [project.optional-dependencies]
-  dev = ["pytest>=8.0"]
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
 
 [project.scripts]
 merge-vscode-cspell-words = "merge_vscode_cspell_words.cli:main"
 
 [tool.setuptools]
-package-dir = {"" = "src"}
+package-dir = { "" = "src" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
