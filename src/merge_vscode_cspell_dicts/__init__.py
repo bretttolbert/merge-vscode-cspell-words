@@ -1,0 +1,1 @@
+"""Merge cSpell dictionaries from VS Code settings."""

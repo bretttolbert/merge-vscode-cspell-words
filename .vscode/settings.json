@@ -1,0 +1,20 @@
+{
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.venv": true,
+    ".egg-info": true,
+    "build": true,
+    "dist": true
+  },
+  "cSpell.words": [
+    "direnv",
+    "iniconfig",
+    "pluggy",
+    "pycache",
+    "Pygments",
+    "pytest",
+    "setuptools",
+    "Tolbert",
+    "venv"
+  ]
+}
