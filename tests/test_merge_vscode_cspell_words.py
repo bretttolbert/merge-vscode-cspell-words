@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 SCRIPT = (
-    Path(__file__).resolve().parents[1] / "src" / "merge_vscode_cspell_dicts" / "cli.py"
+    Path(__file__).resolve().parents[1] / "src" / "merge_vscode_cspell_words" / "cli.py"
 )
 
 

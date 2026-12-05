@@ -26,7 +26,7 @@ classifiers = [
   dev = ["pytest>=8.0"]
 
 [project.scripts]
-merge-vscode-cspell-words = "merge_vscode_cspell_dicts.cli:main"
+merge-vscode-cspell-words = "merge_vscode_cspell_words.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

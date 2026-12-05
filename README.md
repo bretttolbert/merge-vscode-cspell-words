@@ -12,7 +12,7 @@ source .venv/bin/activate # or `direnv allow`
 uv pip install -e .
 ```
 
-The install provides the `merge-vscode-cspell-words` command. You can also run the package with `python -m merge_vscode_cspell_dicts`.
+The install provides the `merge-vscode-cspell-words` command. You can also run the package with `python -m merge_vscode_cspell_words`.
 
 ## Usage
 

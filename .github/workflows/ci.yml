@@ -22,4 +22,4 @@ jobs:
       - name: Run tests
         run: pytest
       - name: Check module command
-        run: python -m merge_vscode_cspell_dicts --help
+        run: python -m merge_vscode_cspell_words --help
