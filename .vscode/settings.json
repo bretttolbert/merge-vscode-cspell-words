@@ -12,6 +12,8 @@
     "pluggy",
     "pycache",
     "Pygments",
+    "pypa",
+    "pypi",
     "pytest",
     "setuptools",
     "Tolbert",
