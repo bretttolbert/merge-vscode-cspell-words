@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "merge-vscode-cspell-words"
-version = "0.1.0"
+version = "0.1.1"
 authors = [{ name = "Brett Tolbert", email = "bretttolbert@gmail.com" }]
 description = "Merge cSpell words from VS Code settings files"
 readme = "README.md"

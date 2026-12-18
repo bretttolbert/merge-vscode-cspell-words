@@ -35,6 +35,17 @@ def run_script(home: Path, *args: str) -> subprocess.CompletedProcess[str]:
     )
 
 
+def test_default_indent_is_four_spaces(home: Path, user_settings: Path) -> None:
+    user_settings.write_text(
+        '{"cSpell.userWords": ["zebra", "apple"]}', encoding="utf-8"
+    )
+    result = run_script(home, "--input-user-settings")
+    assert result.returncode == 0, result.stderr
+    assert result.stdout == (
+        '{\n    "cSpell.userWords": [\n        "apple",\n        "zebra"\n    ]\n}\n'
+    )
+
+
 def test_user_settings_alone_and_custom_key(home: Path, user_settings: Path) -> None:
     user_settings.write_text(
         '// comment\n{"cSpell.userWords": ["user"], "custom": ["other", "other"]}',

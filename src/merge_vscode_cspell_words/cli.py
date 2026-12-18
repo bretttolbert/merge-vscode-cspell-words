@@ -234,8 +234,8 @@ def build_parser() -> argparse.ArgumentParser:
     output_group.add_argument(
         "--indent",
         type=int,
-        default=2,
-        help="Spaces used for formatted JSON output (default: 2)",
+        default=4,
+        help="Spaces used for formatted JSON output (default: 4)",
     )
     return parser
 
